@@ -7,122 +7,345 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Navigation -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">WD</a>
+      <ul class="nav-links">
+        <li><a href="#services">サービス</a></li>
+        <li><a href="#works">実績</a></li>
+        <li><a href="#about">自己紹介</a></li>
+        <li><a href="#contact" class="nav-cta">お問い合わせ</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
   <!-- Hero -->
   <section id="hero">
-    <h1>ミニマルで、速くて、保守しやすいWebを。</h1>
-    <p>フロント実装・既存改修・ECカスタムまで対応するフリーランスWeb開発者です。</p>
-    <div class="cta">
-      <a href="#contact" class="btn">お問い合わせ</a>
-      <a href="#works" class="btn secondary">実績を見る</a>
+    <div class="hero-content">
+      <span class="hero-label">Freelance Web Developer</span>
+      <h1>ミニマルで、速くて、<br>保守しやすいWebを。</h1>
+      <p class="hero-desc">フロント実装・既存改修・ECカスタムまで対応する<br class="sp-only">フリーランスWeb開発者です。</p>
+      <div class="cta">
+        <a href="#contact" class="btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+          お問い合わせ
+        </a>
+        <a href="#works" class="btn secondary">実績を見る</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-shape"></div>
     </div>
   </section>
 
   <!-- Services -->
   <section id="services">
+    <span class="section-label">Services</span>
     <h2>提供サービス</h2>
-    <div class="card-list">
-      <div class="card">LP / コーポレートサイト制作</div>
-      <div class="card">既存サイト改修・UI改善</div>
-      <div class="card">Shopifyテーマ・カスタマイズ</div>
-      <div class="card">表示速度・UX改善</div>
+    <div class="card-list services-grid">
+      <div class="card service-card">
+        <div class="card-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+            <line x1="9" y1="21" x2="9" y2="9"/>
+          </svg>
+        </div>
+        <h3>LP / コーポレートサイト制作</h3>
+        <p>目的に合わせた設計から実装まで一貫対応。高速・軽量なサイトを構築します。</p>
+      </div>
+      <div class="card service-card">
+        <div class="card-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+            <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+          </svg>
+        </div>
+        <h3>既存サイト改修・UI改善</h3>
+        <p>既存コードを読み解き、最小限の変更で最大の効果を出す改修を行います。</p>
+      </div>
+      <div class="card service-card">
+        <div class="card-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+        </div>
+        <h3>Shopifyテーマ・カスタマイズ</h3>
+        <p>Shopifyテーマの導入・カスタマイズ・運用改善をサポートします。</p>
+      </div>
+      <div class="card service-card">
+        <div class="card-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+          </svg>
+        </div>
+        <h3>表示速度・UX改善</h3>
+        <p>Core Web Vitals対応、画像最適化、コード改善でサイトを高速化します。</p>
+      </div>
     </div>
   </section>
 
   <!-- Works -->
   <section id="works">
+    <span class="section-label">Works</span>
     <h2>実績</h2>
-    <div class="card-list">
-      <div class="card">
+    <div class="card-list works-grid">
+      <div class="card work-card">
+        <div class="work-badge">CVR +18%</div>
         <h3>SaaSランディングページ刷新</h3>
-        <p>CVR +18%</p>
-        <p>担当範囲: 設計・実装</p>
-        <p>技術: HTML, CSS, JS</p>
+        <div class="work-meta">
+          <span class="work-scope">設計・実装</span>
+        </div>
+        <div class="work-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JS</span>
+        </div>
       </div>
-      <div class="card">
+      <div class="card work-card">
+        <div class="work-badge">運用工数 -40%</div>
         <h3>Shopify ECテーマ改修</h3>
-        <p>運用工数 -40%</p>
-        <p>担当範囲: 実装・運用</p>
-        <p>技術: Shopify, JS</p>
+        <div class="work-meta">
+          <span class="work-scope">実装・運用</span>
+        </div>
+        <div class="work-tags">
+          <span class="tag">Shopify</span>
+          <span class="tag">JS</span>
+        </div>
       </div>
-      <div class="card">
+      <div class="card work-card">
         <h3>業務ダッシュボードUI改善</h3>
-        <p>担当範囲: UI設計・実装</p>
-        <p>技術: HTML, CSS, JS</p>
+        <div class="work-meta">
+          <span class="work-scope">UI設計・実装</span>
+        </div>
+        <div class="work-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JS</span>
+        </div>
       </div>
-      <div class="card">
+      <div class="card work-card">
         <h3>フォーム改善・スパム対策</h3>
-        <p>担当範囲: 実装</p>
-        <p>技術: HTML, JS</p>
+        <div class="work-meta">
+          <span class="work-scope">実装</span>
+        </div>
+        <div class="work-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">JS</span>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- Process -->
   <section id="process">
+    <span class="section-label">Process</span>
     <h2>仕事の進め方</h2>
-    <ol>
-      <li>ヒアリング</li>
-      <li>提案・見積</li>
-      <li>実装</li>
-      <li>公開・運用</li>
-    </ol>
+    <div class="process-timeline">
+      <div class="process-step">
+        <div class="step-number">01</div>
+        <div class="step-content">
+          <h3>ヒアリング</h3>
+          <p>課題・目的・要件を丁寧にお伺いします</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-number">02</div>
+        <div class="step-content">
+          <h3>提案・見積</h3>
+          <p>最適な方法と費用感をご提案します</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-number">03</div>
+        <div class="step-content">
+          <h3>実装</h3>
+          <p>進捗を共有しながら開発を進めます</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="step-number">04</div>
+        <div class="step-content">
+          <h3>公開・運用</h3>
+          <p>公開後のサポートも対応します</p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- Tech Stack -->
   <section id="tech">
+    <span class="section-label">Tech Stack</span>
     <h2>技術スタック</h2>
-    <ul>
-      <li>Frontend: HTML / CSS / JavaScript</li>
-      <li>Backend: Node.js / Ruby</li>
-      <li>Tools: Git / GitHub / Figma / VS Code</li>
-    </ul>
+    <div class="tech-grid">
+      <div class="tech-category">
+        <h3>Frontend</h3>
+        <div class="tech-badges">
+          <span class="tech-badge">HTML</span>
+          <span class="tech-badge">CSS</span>
+          <span class="tech-badge">JavaScript</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h3>Backend</h3>
+        <div class="tech-badges">
+          <span class="tech-badge">Node.js</span>
+          <span class="tech-badge">Ruby</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h3>Tools</h3>
+        <div class="tech-badges">
+          <span class="tech-badge">Git</span>
+          <span class="tech-badge">GitHub</span>
+          <span class="tech-badge">Figma</span>
+          <span class="tech-badge">VS Code</span>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- About -->
   <section id="about">
+    <span class="section-label">About</span>
     <h2>自己紹介</h2>
-    <img src="https://placehold.jp/150x150.png" alt="プロフィール画像" class="profile-img">
-    <p>フリーランスのWeb開発者。</p>
-    <p>ミニマルなUIと読みやすいコードを重視。</p>
-    <p>要件整理から実装・運用まで対応。</p>
+    <div class="about-content">
+      <div class="about-image">
+        <img src="https://placehold.jp/150x150.png" alt="プロフィール画像" class="profile-img">
+      </div>
+      <div class="about-text">
+        <p class="about-intro">フリーランスのWeb開発者です。</p>
+        <ul class="about-points">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            ミニマルなUIと読みやすいコードを重視
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            要件整理から実装・運用まで対応
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="20 6 9 17 4 12"/>
+            </svg>
+            スピード感のあるコミュニケーション
+          </li>
+        </ul>
+      </div>
+    </div>
   </section>
 
   <!-- Career -->
   <section id="career">
+    <span class="section-label">Career</span>
     <h2>経歴</h2>
-    <ul>
-      <li>2021 - 現在：フリーランスWeb開発者</li>
-      <li>2019 - 2021：Web制作会社勤務</li>
-      <li>2017 - 2019：個人開発・受託</li>
-    </ul>
+    <div class="career-timeline">
+      <div class="career-item">
+        <span class="career-year">2021 - 現在</span>
+        <span class="career-title">フリーランスWeb開発者</span>
+      </div>
+      <div class="career-item">
+        <span class="career-year">2019 - 2021</span>
+        <span class="career-title">Web制作会社勤務</span>
+      </div>
+      <div class="career-item">
+        <span class="career-year">2017 - 2019</span>
+        <span class="career-title">個人開発・受託</span>
+      </div>
+    </div>
   </section>
 
   <!-- Notes -->
   <section id="notes">
+    <span class="section-label">Blog</span>
     <h2>ブログ</h2>
-    <div class="card-list">
-      <div class="card">準備中</div>
-      <div class="card">準備中</div>
-      <div class="card">準備中</div>
+    <div class="card-list blog-grid">
+      <div class="card blog-card">
+        <div class="blog-placeholder">Coming Soon</div>
+        <h3>準備中</h3>
+      </div>
+      <div class="card blog-card">
+        <div class="blog-placeholder">Coming Soon</div>
+        <h3>準備中</h3>
+      </div>
+      <div class="card blog-card">
+        <div class="blog-placeholder">Coming Soon</div>
+        <h3>準備中</h3>
+      </div>
     </div>
   </section>
 
   <!-- Contact -->
   <section id="contact">
-    <h2>お問い合わせ</h2>
-    <a href="https://forms.gle/dummy" target="_blank" class="btn">Google Formで問い合わせ</a>
-    <p>通常24〜48時間以内に返信します（ダミー）</p>
-    <p>メール: <a href="mailto:dummy@example.com">dummy@example.com</a></p>
+    <div class="contact-inner">
+      <span class="section-label">Contact</span>
+      <h2>お問い合わせ</h2>
+      <p class="contact-desc">お仕事のご相談・ご質問など、お気軽にお問い合わせください。</p>
+      <a href="https://forms.gle/dummy" target="_blank" class="btn btn-large">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+        Google Formで問い合わせ
+      </a>
+      <p class="contact-note">通常24〜48時間以内に返信します</p>
+      <p class="contact-email">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+        <a href="mailto:dummy@example.com">dummy@example.com</a>
+      </p>
+    </div>
   </section>
 
   <!-- Footer -->
   <footer>
-    <ul class="sns">
-      <li><a href="https://github.com/dummy" target="_blank">GitHub</a></li>
-      <li><a href="https://x.com/dummy" target="_blank">X</a></li>
-      <li><a href="https://linkedin.com/in/dummy" target="_blank">LinkedIn</a></li>
-    </ul>
-    <small>&copy; 2026 Freelance Web Developer</small>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <a href="#hero" class="footer-logo">WD</a>
+        <ul class="sns">
+          <li>
+            <a href="https://github.com/dummy" target="_blank" aria-label="GitHub">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/dummy" target="_blank" aria-label="X">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/in/dummy" target="_blank" aria-label="LinkedIn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; 2026 Freelance Web Developer</small>
+      </div>
+    </div>
   </footer>
 
   <script src="script.js"></script>
