@@ -1,0 +1,132 @@
+/* style.css - ミニマル青ベース・レスポンシブ・カードレイアウト */
+:root {
+  --main-blue: #2563eb;
+  --light-blue: #eff6ff;
+  --text: #222;
+  --bg: #fff;
+  --card-bg: #f8fafc;
+  --border: #e5e7eb;
+  --radius: 12px;
+  --transition: 0.4s cubic-bezier(.4,0,.2,1);
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+section {
+  padding: 2.5rem 1rem;
+  max-width: 900px;
+  margin: auto;
+}
+h1, h2, h3 {
+  color: var(--main-blue);
+  margin-bottom: 1rem;
+}
+.cta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.btn {
+  background: var(--main-blue);
+  color: #fff;
+  padding: 0.7em 1.5em;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: bold;
+  transition: background var(--transition);
+  box-shadow: 0 2px 8px #0001;
+}
+.btn.secondary {
+  background: var(--light-blue);
+  color: var(--main-blue);
+}
+.card-list {
+  display: grid;
+  gap: 1.2rem;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  box-shadow: 0 1px 4px #0001;
+  transition: box-shadow var(--transition);
+}
+.card:hover {
+  box-shadow: 0 4px 16px #0002;
+}
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+footer {
+  background: var(--light-blue);
+  text-align: center;
+  padding: 1.5rem 0 1rem 0;
+  margin-top: 2rem;
+}
+.sns {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 0;
+  margin-bottom: 0.5rem;
+}
+.sns a {
+  color: var(--main-blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Responsive: Card columns */
+@media (min-width: 900px) {
+  .card-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 600px) and (max-width: 899px) {
+  .card-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 599px) {
+  .card-list {
+    grid-template-columns: 1fr;
+  }
+  section {
+    padding: 2rem 0.5rem;
+  }
+  .cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
+/* Google Form iframe (if used) */
+iframe {
+  width: 100%;
+  min-height: 480px;
+  border: none;
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+/* Fade-in animation for IntersectionObserver */
+.pre-fade {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.4s, transform 0.4s;
+}
+.fadein {
+  opacity: 1;
+  transform: translateY(0);
+}

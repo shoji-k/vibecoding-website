@@ -1,0 +1,24 @@
+# Node.js / pnpm
+node_modules/
+.pnpm-store/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output
+/dist/
+/build/
+
+# Env
+.env
+
+# Others
+*.swp
+*.swo

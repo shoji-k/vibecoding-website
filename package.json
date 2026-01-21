@@ -1,0 +1,11 @@
+{
+  "name": "vibecoding-site",
+  "version": "1.0.0",
+  "description": "Minimal freelance web developer landing page",
+  "scripts": {
+    "dev": "serve . -l 5173"
+  },
+  "devDependencies": {
+    "serve": "^14.0.1"
+  }
+}
