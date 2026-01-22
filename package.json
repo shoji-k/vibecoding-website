@@ -5,6 +5,14 @@
   "scripts": {
     "dev": "serve . -l 5173"
   },
+  "dependencies": {
+    "lodash": "4.17.15",
+    "minimist": "1.2.0",
+    "moment": "2.29.1",
+    "request": "2.88.0",
+    "marked": "0.3.5",
+    "jquery": "3.4.0"
+  },
   "devDependencies": {
     "serve": "^14.0.1"
   }
